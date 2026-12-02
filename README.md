@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/05HeightOfAPoint` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppHeightOfAPoint`](https://github.com/YuZhangWang/CppHeightOfAPoint) |
-| 配套博客 | [Height Of APoint](https://yuzhang.wang/project-cpp-height-of-apoint/) |
+| 配套博客 | [Height Of APoint](https://yuzhang.wang/203-cpp-height-of-apoint/) |
 
 ## 目录结构
 
@@ -130,7 +130,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Height Of APoint](https://yuzhang.wang/project-cpp-height-of-apoint/)
+- 博客文章：[Height Of APoint](https://yuzhang.wang/203-cpp-height-of-apoint/)
 - GitHub 仓库：[CppHeightOfAPoint](https://github.com/YuZhangWang/CppHeightOfAPoint)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
